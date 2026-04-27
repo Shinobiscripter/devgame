@@ -1,0 +1,2586 @@
+{
+  "effects": {
+    "files": [
+      {
+        "type": "image",
+        "key": "slash1_00001",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Slashes/1/slash1_00001-aLgYye3uM9PTOgdKfC2QAvNfEUTCs0.png"
+      },
+      {
+        "type": "image",
+        "key": "slash1_00002",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Slashes/1/slash1_00002-j8a55uD91Cg2RfEs3BrI1b2KhBwpQS.png"
+      },
+      {
+        "type": "image",
+        "key": "slash1_00003",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Slashes/1/slash1_00003-vVZajPKpVIdEAPjtzgqvnLyunDqR7H.png"
+      },
+      {
+        "type": "image",
+        "key": "slash1_00004",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Slashes/1/slash1_00004-rICsRIstk75nyb74OkBMNubhO19O1N.png"
+      },
+      {
+        "type": "image",
+        "key": "slash2_00010",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Slashes/2/slash2_00010-gKKhNCs0KvbiFLhUJNUmBEXE2OXu4x.png"
+      },
+      {
+        "type": "image",
+        "key": "slash2_00011",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Slashes/2/slash2_00011-kUgUpVODq9GXaPQHTP5VrbwPtOibaV.png"
+      },
+      {
+        "type": "image",
+        "key": "slash2_00012",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Slashes/2/slash2_00012-CmdJ0uccljpLUjK8xfkVGsExgYRYS0.png"
+      },
+      {
+        "type": "image",
+        "key": "slash2_00013",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Slashes/2/slash2_00013-AaD4YoxIon9Z5npsu7BxfzKFSktSOf.png"
+      },
+      {
+        "type": "image",
+        "key": "slash3_00016",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Slashes/3/slash3_00016-79whB7ajXJos3Zc1Fldr5voN2zVUV1.png"
+      },
+      {
+        "type": "image",
+        "key": "slash3_00017",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Slashes/3/slash3_00017-kO0LWCQIaimabxtWOsiij5p4HxeF0u.png"
+      },
+      {
+        "type": "image",
+        "key": "slash3_00018",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Slashes/3/slash3_00018-FfKFRj9Vrrbyw4AQmFdwzNtGoym7Qx.png"
+      },
+      {
+        "type": "image",
+        "key": "slash3_00019",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Slashes/3/slash3_00019-KwO0PsvrhuSgy0G1V8Ggvkqcum0sgU.png"
+      },
+      {
+        "type": "image",
+        "key": "slash4_00027",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Slashes/4/slash4_00027-JWTBNWNtgqQYexhO7Zx0YEY3eIDSRL.png"
+      },
+      {
+        "type": "image",
+        "key": "slash4_00028",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Slashes/4/slash4_00028-Vq7DUYcClkoPyas6r6v1Tc1vzM3lnw.png"
+      },
+      {
+        "type": "image",
+        "key": "slash4_00029",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Slashes/4/slash4_00029-CvWUfogsGgHp9rei5eIzItQ00DfuTL.png"
+      },
+      {
+        "type": "image",
+        "key": "slash4_00030",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Slashes/4/slash4_00030-FsySGtpcfwHIJ5RcGHXT1exEuYidxk.png"
+      },
+      {
+        "type": "image",
+        "key": "blood1_00001",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1/blood1_00001-1axHqx0f1Mv9Wee1bNnUQ9HF7Ij6HE.png"
+      },
+      {
+        "type": "image",
+        "key": "blood1_00002",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1/blood1_00002-uG0WBUkkHxiZ6HBPI9X03iyGL2zrV8.png"
+      },
+      {
+        "type": "image",
+        "key": "blood1_00003",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1/blood1_00003-Dut1FK5wokq521L1Ss9qRTLt7wbgAT.png"
+      },
+      {
+        "type": "image",
+        "key": "blood1_00004",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1/blood1_00004-3TqtEsP4iVuBdiUoSPvgacij6UE40V.png"
+      },
+      {
+        "type": "image",
+        "key": "blood1_00005",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1/blood1_00005-ly1ht1lGit6BK6JT4puLE2WRq4imHa.png"
+      },
+      {
+        "type": "image",
+        "key": "blood1_00006",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1/blood1_00006-LlIf46Q8M0iyEhaidatkmAo6VXw9dr.png"
+      },
+      {
+        "type": "image",
+        "key": "blood1_00007",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1/blood1_00007-1i5KI6jAO0RTmWSEreL6TeobILlD5Z.png"
+      },
+      {
+        "type": "image",
+        "key": "blood1_00008",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1/blood1_00008-ZjixTfz2ZJTX046Vfo1b2GMraAUoXK.png"
+      },
+      {
+        "type": "image",
+        "key": "blood1_00009",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1/blood1_00009-Ms5XWkVReMtUGHKnJk4hvEqcw543bK.png"
+      },
+      {
+        "type": "image",
+        "key": "blood1_00010",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1/blood1_00010-9q0qKtdMsZteNTrg9WjBZA0xWm9ThT.png"
+      },
+      {
+        "type": "image",
+        "key": "blood1_00011",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1/blood1_00011-HgrWQkFbpnGfEuEwaU4640UVETbUg9.png"
+      },
+      {
+        "type": "image",
+        "key": "blood1_00012",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1/blood1_00012-AxHXp9WHHTfoIN9XwjYWoxIfSnr19B.png"
+      },
+      {
+        "type": "image",
+        "key": "blood1_00013",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1/blood1_00013-Ry1MNcO6gOmac33yNYqj5XsEDgcuws.png"
+      },
+      {
+        "type": "image",
+        "key": "blood1_00014",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1/blood1_00014-2yaj6rGK4QQi8gCjh7MfpEB7C53VzR.png"
+      },
+      {
+        "type": "image",
+        "key": "blood1_00015",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1/blood1_00015-2pnWUaTzyaOwm3yvXEP27jakTN4xlD.png"
+      },
+      {
+        "type": "image",
+        "key": "blood1_00016",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1/blood1_00016-dj3iKsYdDdA0g21T7L2FmEDk5swx1B.png"
+      },
+      {
+        "type": "image",
+        "key": "blood1_00017",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1/blood1_00017-mfKwjnyMx0npguA4h5Rl2y9ojvqp7l.png"
+      },
+      {
+        "type": "image",
+        "key": "blood1_00018",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1/blood1_00018-6gMRKYKVfuc2ZTskeNTup53HhpbpDm.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgush3_001",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt3/bloodgush3_001-zFxUa7LRFP0XeKnVw0pUqHuxzbrLze.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgush3_002",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt3/bloodgush3_002-6qoQyRTarnkOYfKsz6wmAygZFoMtUP.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgush3_003",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt3/bloodgush3_003-Y33LcPtyXu35sQyFtNYN6I8lHJmRn7.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgush3_004",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt3/bloodgush3_004-WyxCrj1eCkiBAUqH72LrEE0qXvduH3.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgush3_005",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt3/bloodgush3_005-JyVIkbrPs7GsGdUxbAZYWJhQ6lM0RQ.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgush3_006",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt3/bloodgush3_006-kOeXWjIfiNugIL0jFCyt0p3zIgjSF7.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgush3_007",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt3/bloodgush3_007-R1aW4cec8Oev8zoHRlGliZbDR7IfrB.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgush3_008",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt3/bloodgush3_008-jXNngj5JjzPgEyEwygaLLVYLoUCeS9.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgush3_009",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt3/bloodgush3_009-gc0Q0jTSl4C4wXqdQ8vvfgcJIWgW1c.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgush3_010",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt3/bloodgush3_010-iDtjlKp2BvcuBVmFHesipaZkskqoLa.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgush3_011",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt3/bloodgush3_011-g5qriLsVq6vEkOjqW0MbPzdjfCri1x.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgush3_012",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt3/bloodgush3_012-L0pHnHe37O6ICIN3y3TN4ZsGpsU5KC.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgush3_013",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt3/bloodgush3_013-qRo4Pux1L1KUYv9KmViadILfjCRgrj.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgush3_014",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt3/bloodgush3_014-u7wLqD6nGLb1ojW7ZSvUj9b5SNr88q.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgush3_015",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt3/bloodgush3_015-Ccmkijby8LNCmQAEtGrhzjuOHqertX.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgush3_016",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt3/bloodgush3_016-jr0l1OYjNJfUo1c1I84Jn1vZYR9kFK.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgush3_017",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt3/bloodgush3_017-4tBpRB0X6569TYtbbuLG8Muvue34NC.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgush3_018",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt3/bloodgush3_018-6nYRrNckA8WvZB5B98LfGlYRYTAlcf.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_001",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_001-AGwRI8UYX7HUReqQZrZmTQAMVgylun.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_002",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_002-TLYxKI8W6qvkiXAIhmqshkd07ScvzN.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_003",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_003-nccf5Qx8UfuEDtVJCjnXMmHMqVefug.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_004",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_004-hJMk4qczvCdEI15wLaFYWqcYZuODlD.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_005",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_005-WsvKTJ2jjuzru1DBY61hicizyoGpbU.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_006",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_006-UEvY2MsvTKSPBNNfBgXPsV4wIpVkd6.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_007",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_007-GObu1fSJRt31VnrFNbDSWGho89UDT1.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_008",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_008-OsMTld30tFrwRKXeOnPeyWwCHxs3a4.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_009",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_009-2aHI7ASaZYcfhO8IeTdtDLl6ZV9LHx.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_010",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_010-XqwjzUYvKkHuWmhsIisuBu7TxQ1Ou7.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_011",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_011-fWKN4b1hqLKfyXRSVvMJYRClNbuVGu.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_012",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_012-Ovuvm3hrFupsS6gmeC3jLjdGLhRC32.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_013",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_013-8kvNsqCPIluZibgfFFiV0fu6V840KW.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_014",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_014-EDPSLINoBMcjb6E7YciMspEhlewq41.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_015",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_015-N5ki0jgMEz0fBwg6DAb9F5QK55eTI9.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_016",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_016-0LYXZ0CNsTzCh6ZzFcopumApmvjtoa.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_017",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_017-MvlNPDtGl9gd0Sgvv3qVZNoMoKIojj.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_018",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_018-TkwbhOlXcyH2MnrXoYHknaHWrLKFqB.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_019",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_019-pzTdZKTwflbD2ZgAN7ova4nVhqDdfJ.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_020",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_020-iud3itR2YeIX1PWrMtIOUOs6s7Zff3.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_021",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_021-cTI0FVqWHQP29NsvXjObxsPb2axwl2.png"
+      },
+      {
+        "type": "image",
+        "key": "bloodgut3_022",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt2/bloodgut3_022-AVoux6uY6Pwrpe9abrNYYLLYTmNUr4.png"
+      },
+      {
+        "type": "image",
+        "key": "darkerblood1_00001",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1DARKER/darkerblood1_00001-D5GIy6sVR0x9cNPBazYmRsVEyJe0Nf.png"
+      },
+      {
+        "type": "image",
+        "key": "darkerblood1_00002",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1DARKER/darkerblood1_00002-3cXJxtYDhTn5BRaV9a3ZY7dTwl6uc5.png"
+      },
+      {
+        "type": "image",
+        "key": "darkerblood1_00003",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1DARKER/darkerblood1_00003-2Fv5USNOsWljfCBI7oOkoZURhJrWDh.png"
+      },
+      {
+        "type": "image",
+        "key": "darkerblood1_00004",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1DARKER/darkerblood1_00004-FUE5wcC2jLuCmWCbT4FD4hkRkaRP0C.png"
+      },
+      {
+        "type": "image",
+        "key": "darkerblood1_00005",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1DARKER/darkerblood1_00005-ClC0W2NYk8mahe0r8UJkyHkQwiDVoM.png"
+      },
+      {
+        "type": "image",
+        "key": "darkerblood1_00006",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1DARKER/darkerblood1_00006-eeqCNC0Nuikg8Ii0o4UrAZSxecTO3s.png"
+      },
+      {
+        "type": "image",
+        "key": "darkerblood1_00007",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1DARKER/darkerblood1_00007-gfMcWdq5DxaiPVpKWX3Udb4lVihnJF.png"
+      },
+      {
+        "type": "image",
+        "key": "darkerblood1_00008",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1DARKER/darkerblood1_00008-fgXDbVLX0LU5QseK0ZdosYkWC0JIys.png"
+      },
+      {
+        "type": "image",
+        "key": "darkerblood1_00009",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1DARKER/darkerblood1_00009-NbOW2Wmzz7XucWEQPlekFKdeFBMJ65.png"
+      },
+      {
+        "type": "image",
+        "key": "darkerblood1_00010",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1DARKER/darkerblood1_00010-IQg46Mflr2epQEXeiDbfh1JMmgqoWt.png"
+      },
+      {
+        "type": "image",
+        "key": "darkerblood1_00011",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1DARKER/darkerblood1_00011-CyykLkUaHBTroRWmNeYWN3olSOTjzS.png"
+      },
+      {
+        "type": "image",
+        "key": "darkerblood1_00012",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1DARKER/darkerblood1_00012-Y9vdhot3rw8nJfcVNNT9drBRwqusc6.png"
+      },
+      {
+        "type": "image",
+        "key": "darkerblood1_00013",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1DARKER/darkerblood1_00013-yoezY7xDZTeP2DpTLZVCNw2MAt2HcU.png"
+      },
+      {
+        "type": "image",
+        "key": "darkerblood1_00014",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1DARKER/darkerblood1_00014-rZosSnTh06DNLZQN7PcXtgiR597NMT.png"
+      },
+      {
+        "type": "image",
+        "key": "darkerblood1_00015",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1DARKER/darkerblood1_00015-JPdLtgd9WH3o8etaZAqCKrv0XqIHJG.png"
+      },
+      {
+        "type": "image",
+        "key": "darkerblood1_00016",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1DARKER/darkerblood1_00016-Rx9hCQIiXoQXzvJDqi9UbZUjDLJeat.png"
+      },
+      {
+        "type": "image",
+        "key": "darkerblood1_00017",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1DARKER/darkerblood1_00017-QOFDFZZbiPrOSczUv7ZsixC8f7q2Ma.png"
+      },
+      {
+        "type": "image",
+        "key": "darkerblood1_00018",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Blood/bloodspurt1DARKER/darkerblood1_00018-g68N4DXG80iQKisBNvrD6Wt2lWUufU.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00000",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00000-HsmVzpBdM68websPbMSUl3XVE7EQ5N.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00001",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00001-vXyrY1FHO0mGcutL8Ez0BNycX73sH5.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00002",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00002-Syu4pwlXTo5gBjKoiLW7oAGvTYWv9Z.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00003",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00003-wvGt4ka0qsMezn8bGJLgme8gn5AxeG.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00004",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00004-eeYQyNTIsPotqgqzkDzcZqmnhefQOK.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00005",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00005-cCSPKZgj9essO7nW4iHq32y9GJOlgl.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00006",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00006-AKd25EMQDkE92oJJZ4VVjnxEWxSCiN.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00007",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00007-KH4qNAK9Qk4MJGpUKlclTs67q1j4rX.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00008",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00008-29bTHDx15y5Vv37swdHTO74LtuVZpc.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00009",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00009-wAl10NRzq00zDHXYCKUu9SyuclZ9D0.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00010",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00010-EUtp01aTiZATZO5kO2EfWjo1pVlnKF.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00011",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00011-ur9kovXjZR9AXmmKky5e5rYpqHJbmh.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00012",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00012-tGgxQ7QGz7yS7UVvJ5BeHyGpMSwIol.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00013",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00013-1JWyzsDpcSz9bmS81nYp8KJLmkX73d.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00014",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00014-Abcxjn75hYg5PTo78VZIGDqtYXUP8r.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00015",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00015-O3zEM2loJu8hs8bZRbpdBJRwrUXfhd.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00016",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00016-NlmbxQHNBTSbCdMjEUX6z0t5tkkKjX.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00017",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00017-mDYQrcOuOwEgSKJQI6Q2vn14wTy7DF.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00018",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00018-1kbGw0c49S4GPOjSE4QpzgphB2WAml.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00019",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00019-SuC8wDHpwH0ZOEM7xN60hGIFXa6lif.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00020",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00020-7tf56LPnRtdx5mVZLYw5fYqOSmQwNK.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00021",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00021-CdHDeUcZJhFORP5DqGxTOZvrh18gsZ.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00022",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00022-vv6paodSXkyY3Z9mrIAGdWMN3e0Qg9.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00023",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00023-BwhZgZlB8JafS9GUzaRUfX1KihwvYr.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00024",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00024-MMFLdriq6WxUVBCmTh3h8HLFFxDPb3.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00025",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00025-R161nXUPQ7rIkFBv4N64fFzkSN333U.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00026",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00026-X06s8M7tgotFmanLA6nP85fdea9911.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00027",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00027-YhSqrwMmcZiLM0pnYvqO3eJhtTwCmF.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00028",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00028-rBi2qzrGEZpv72PleAJM0FElNY65sm.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00029",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00029-t647FdrsAfVH0jT4fyuTQ5itBMtCai.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00030",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00030-CJnFZRuOtgfUXVPk0F4hmt0t7gqyvE.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00031",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00031-w0p3QwogpHe0iFz09GJ2hZaE0YmBog.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00032",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00032-vpjFEfgWgMRkiua77LJqR1zygLDAli.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00033",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00033-iZJKoB5jo92TE8GzdNdzkSddRko9mc.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00034",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00034-1UuW6Vhyj2R91K9v7b62jPZVr9DWHh.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00035",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00035-tdYSCNAiD9Ao2iIjcSiBUFyyKRlJms.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00036",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00036-kqL5NuXCbeEYQNg9JX1Bt4g0d1NjEx.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00037",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00037-lElvBSAQmglrUVJlzbPkM0KVBAXtZO.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00038",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00038-QRBtNgwKsGh2TNnRGb8Je84fvpJC7P.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00039",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00039-a1xo9uogteARBDk8HCWbfJhjIfg13e.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00040",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00040-RrEXXIWiIu16dOFW6BctiqSIz46iUN.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00041",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00041-lzVJ9s5sa0bi5XotSi2zOSlf89H70O.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00042",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00042-VjgFFy8PHelqomsxrumBWO7JFCHyWu.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00043",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00043-1rUesrHgiP2u7TFGDHJLV4HuuKeK48.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00044",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00044-9A1C5bDpP7vhmscqRxzvAaYAeenbbf.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00045",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00045-xFP6WvuaJA6zBTwpkR54vcNgeN5MBW.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00046",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00046-UMa8FyDKTtWNijLphP35PZLcnqeJtl.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00047",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00047-08GUfY1so6JiUQmG0vIve3cKgxfSKb.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00048",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00048-k1nZ0td1YkKwZRTAj94iSCHle1ZH84.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00049",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00049-AFcpgv4p5cg5cTxrLHHOlRVlV5IUtX.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00050",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00050-JQcBSJ1aVbuCcv3XM5AtF4wDcs1DdR.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00051",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00051-4Jjh8rlhGR5Plu1qv04HUJZPsL6oDQ.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00052",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00052-ERNyQomUiMhkxAW2HcXzIzXYdy5EDY.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00053",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00053-FMP9n0eAztY3dPkgzdoAYRlmPWN8RQ.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00054",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00054-Y0Q7kTjPCBReKqazEPjW3VWIYmLdRl.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00055",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00055-M5OD557dxzkM1WDLG4i7ykLogS3sWF.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00056",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00056-A6nJLhV5ZDJKaUplh35h0Ku93eTyxm.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00057",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00057-8gCX2YbfppICQfaMGF6SsFlKnL2QuL.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00058",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00058-1VaaR59C1vUeANBp5iHLtn7s5SnvVn.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00059",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00059-p7kgP6EknCQnh4JppCTbLtOBDy6ydA.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00060",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00060-FXJgcosVjbOhDR6DyV3KNzHDH468H1.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00061",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00061-QQlNHsw1LwkagumKtslBlIpZWQozUj.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00062",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00062-w7SwnPKrThh9OfUoK1W3AwjtVcM685.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00063",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00063-mnfOy2M0tfvyMdTlXyCNPAsGD9Mf94.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00064",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00064-WZhfOh83QjT1RkEooxUJihfFkIMnDL.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00065",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00065-zejL1Fuv8qh19m3loRspiazWgeCR14.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00066",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00066-UCmVPa6VA9jn2meQQnotq27WxNzUla.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00067",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00067-lNEtzmjDrElikqM8Z7gFDrX0WPN5aM.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00068",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00068-WqFf2AV3KuYqhJK7BXqc0GPrX7maOk.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00069",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00069-FcTD7QcY2TEuxljXOIUB8LVHbdhQLq.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00070",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00070-8VjWSbQrBWtQPZdGj3PaFC8O4olJF9.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00071",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00071-8adSWFVujKcYFinHfvvO1zMGl5jqaU.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00072",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00072-QhcrwFmwEIJAykZlfoo6je3zQYPywt.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00073",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00073-HGj8IEcQ4zkMYV0RV53LsJtIGBZWl7.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00074",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00074-cMAnk9NJZuCsFsSMzu1P33r8GvhEOW.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00075",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00075-niVUT7Vi6gD75ZNFOYI4wL15wFaLax.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00076",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00076-Qkm2FPASF0PmxSuqvrhtVXNUWradyn.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00077",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00077-usDX0ofG7aG3iCw9X9e0LF2iEkxKUh.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00078",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00078-BC07p7SZ7yO8U7BSHYqJJvv3Jbn1I3.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00079",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00079-jqOX8wZaObZttsNDUgRG2zexuZ9U25.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00080",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00080-r8QnZdo10ozxGjWrhwEJrx1T8qHLDT.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00081",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00081-U6tnRv0tfyvsmSVsws34kSLD4xz4jw.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00082",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00082-cwecsOLoKuRaoQqCzPB6hMddhBdJ4k.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00083",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00083-VkoOkuS1rayLKvCgK1eaAOPGIoCY78.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00084",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00084-qs6cnzLiPRcwqayJ4y698oJVHaVDsT.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00085",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00085-EoN3AHQTZn0SHwBXInN87cEZLEdnGg.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00086",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00086-TcIuKzcpS2AoqU2NKEdShCHZ7GcgZl.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00087",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00087-cXGbfaBYC9DNhOCOozDJ1O1kAoQX7f.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00088",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00088-W9t2G4bnq7OSyufDUt38aCOhk2e1AC.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00089",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00089-QLudSMOqt5WPcMvG8XtIUkSV8MJ1ng.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00090",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00090-JTC6rQ57Kx4poY96qriBJiIHTaC0yc.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00091",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00091-7Tyl725DXJApuTmCWLxCeSWjrL4tTv.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00092",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00092-5krs49bLl7knU9og6JNBNoiFoQhnmG.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00093",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00093-CgrhoCjc8v3LvW7Z6pAOOhpsjqrqVF.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00094",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00094-fCxk04qx1QHknsedKneUiw5qCep1c0.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00095",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00095-CFvh2vTPTpczd92ozOPD7VsjbvAadU.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00096",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00096-uZxGM5EiASNi8vILSRvCGKl99Uwzk6.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00097",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00097-rKIHEHH9iQutiwUxVeAmfuY40wYvZO.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00098",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00098-CykN9ukQacHYAqf9PYCqXtUZLIZtYJ.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00099",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00099-flF6ClWwmBgHcoI4uulOByCsRaBOQ7.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00100",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00100-VlMRNT1iA8Zhw7AdMDsaue55yePQU8.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00101",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00101-48kuJTXA8r22By3rf2G7F8gnhUYfhW.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00102",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00102-zVe5ZOQe7tZ34dq2BNlz7w5IjhHItB.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00103",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00103-2ZIlWzHQpqk1kAN2KaKOvyX070rmg6.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00104",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00104-IFxMOVr47vYEEMGZI33mUedqkD4El9.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00105",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00105-GJWPlwxWKi9QnOESvgRgHcKn42mj6q.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00106",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00106-MqVeIcfIPIQx6B9yRQkCVs3roKZ6iB.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00107",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00107-7NnQlpzAWigAZhgG1gloXXvymbRqwp.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00108",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00108-GRvGvZ5og5Q92ivCscDJ7IEGNJRh5q.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00109",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00109-lOBZjxeoVAXrTeUocDVzomKtFPdpnP.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00110",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00110-0Fe2tY8D9QouEAlMpmFsZAeqkUJDmb.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00111",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00111-ahTrxLjjOvHKWwqXCoH1ZnLx1d8z0t.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00112",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00112-eqFZFBSxY6AjoCZ6uwaJfgBT91PKuO.png"
+      },
+      {
+        "type": "image",
+        "key": "expl2fixed_00113",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion2/expl2fixed_00113-hd8CQQBU8k1KUoDRZbnn7YnrDztncY.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00012",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00012-lR4uMRqGba5ayh0mPITuWkt263vmlF.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00013",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00013-9zN1OLq8PJGvF99ke6Xf4piF242vmo.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00014",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00014-Boj5078wDWeIrr59qaW3F1hvt4uCnH.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00015",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00015-PnGFPSXDOSce62fsnTzdrdP0V9d0d9.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00016",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00016-PPhUmbEtistX845993kJOqGV0uHkd4.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00017",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00017-gnsoItgNgn41YBxFcyh3J9Ko4Yl8JD.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00018",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00018-59hoO0tQFWqgxtHi9F40RCy8qvHMz0.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00019",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00019-X0nwJ6IT69sEAaKEbPBrqoETJB7P1e.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00020",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00020-MYIwnKADpCuG933vTHcrPRiCUICVW4.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00021",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00021-EShcaADhuvXmcS6CFpP4UGX4VeNWRH.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00022",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00022-SfKsfYK0B2aMeBNd0q2GVJexkqq9G2.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00023",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00023-eV8cQKNElKDgl5KNdb6mamDSbNpKdh.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00024",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00024-PbZ26VlQ5waqc56eC5uWgJ58pKDzpD.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00025",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00025-AqQdoI2Ifnh0buvKc9MPJFD80rY6Vm.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00026",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00026-IUUqGjnxI7Z3LoMsKNEAsCJAcSTwlE.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00027",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00027-CV4NKs6nQ8N8sR6NvGEBTa50P09Req.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00028",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00028-7jzqjYWPGmB9iMPDopRD8u3pW8qyni.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00029",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00029-bVrLmonyUpcQEIHUYdFGDPGPpAGrQz.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00030",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00030-SyiCkO3hWxqOxtAl7C7FkqvV1YMoI8.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00031",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00031-wkovdkdjtgYUWLozAtQfJjVkvkziJE.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00032",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00032-SIhMKtnzbyLQBBBPoxkG0XnkzD5KAI.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00033",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00033-9BA6G0046c6b7ntgUkve195MipwsFI.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00034",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00034-uAFXylMCVNt98NHLs233Y13jwikrcA.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00035",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00035-XAspKl9Lty7Ewi3vDorcLyRQobnb6f.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00036",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00036-wdwyWYeXH7a8k3GkYLxs9p4v1bjzwD.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00037",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00037-eDrOGeeqHqjK3R94VEs0nAz1IABQSk.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00038",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00038-xwyXcNcPHWJ7t9OONrK9GfYFn9vn88.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00039",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00039-1ys9Q1ZFIbtRnG9z1We9Mw2NRJPpRJ.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00040",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00040-h6slKsRJHAp3ECapGTWIYtnIFhr4Ha.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00041",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00041-yMDGhPTJq82qAvGSmEUlOd09NWi7KR.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00042",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00042-DCc763je1FhvC7vndc9ful3uLwcmGc.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00043",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00043-QUmjyVqInEuJjMwwVDjvsc7XDtqj1w.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00044",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00044-tTVQmgHnbgqpj8Ew3OeTZj1j8ycLd6.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00045",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00045-8PskHR2LLT3J9uFxmjlT2yYtIHiBia.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00046",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00046-RHuOcn9h60RqhL7Auby8CDwNBQQdPa.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00047",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00047-srnYJPF8WKB1DgB8G7BJawkePkaYuy.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00048",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00048-NEpDnIKiXCqvEYdovvMuk7uBk2hKUn.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00049",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00049-WeTAN6sj4Zee01LymyATDrG0fstGkO.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00050",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00050-9sFrPhHUBTff2ExEAB0vKf07w7OovK.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00051",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00051-wIAePlfT1gF3zknZEfvroiO4FmVkEi.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00052",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00052-ZW6T1jrdOOwnq3i2erPD5WB1K3aeCH.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00053",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00053-60HYWBrEVYamNwV7Zse9gfhBquukWX.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00054",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00054-9H8F2mEAcbsCyPeQFWA8VjsUVUq4bm.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00055",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00055-bzli8Or1NYd1LiRukp2i7ic6SQBGii.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00056",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00056-ydInJBr2mVgakaum3pwYvffit0JrUN.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00057",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00057-BZQa1KatE91N3k6U8Ru3TA9DQvzTAM.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00058",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00058-soadoNQLWrXxEo1DNI8HWAF9C4iY2j.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00059",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00059-b4jeuxkZTAn0D6em6MyG5AR3qeHc18.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00060",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00060-wKfmtXZNbnEuyBj9OzD3f7grfQZgBC.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00061",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00061-3zKJEroplskrTA1oFNy8A3AWSkazix.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00062",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00062-eiJYs1Qbzs4auPdCLSiqw3ZFCH7cwF.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00063",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00063-bJs5xNRbLILMAENYf5qCEQ4rt6LgiB.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00064",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00064-GvrcvjRNt0hDvntemd2M1t1thnPGjW.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00065",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00065-nkQjtPT9PnjbIsH45ZhccMLhR47q4g.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00066",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00066-ateH6cuvH9NPpWrBUHWEVkMvZq1qDn.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00067",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00067-Vj9pf8izzZOzYhWSMoGxXT9bSobXYG.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00068",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00068-OkrYnoFJDcRvpxVfHfRCX8bEIvZnYf.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00069",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00069-f4O9ngLMvTxkMnPETEmT3HgPnCxXeD.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00070",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00070-MPLlzCoeTT83RmdQTHYTnzcMwsZAs1.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00071",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00071-MVmYsmiBdaSA7uvIANyWnkt1eomefq.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00072",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00072-MlS0pifiorZp83lfwNbySnLBxPVGng.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00073",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00073-CRYpAfqks5u691rLzGjhJDZxBMEapy.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00074",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00074-oz15lAIOwrytNKt96T6r8PPQAuzvnq.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00075",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00075-qjbfYFAtEfEG60GhEAdMdYgrjDbDby.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00076",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00076-oFxRVu3As4WHlMhZSaw4V7lAUpCrBW.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00077",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00077-Ld5CZB0rjQJwCgtUVdhARbMCqvo2LE.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00078",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00078-vAAHC3GX6mDLKaxB6Zm5Z25hsCNMKI.png"
+      },
+      {
+        "type": "image",
+        "key": "fire2fixed_00079",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames2/fire2fixed_00079-HSYGwZGHDLBrksWPQewq8axCSeOQxZ.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00001",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00001-3NVsetGas6g9tw7pUdWEYSl0M7aJro.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00002",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00002-QxsrOYNaGFCtZGYeVfU7v4AmW70pKa.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00003",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00003-3SeifUGPzlD5yhDXKFCAj2kJLVff2X.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00004",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00004-UZnUTYN1Xw02YC228g16unMwFXWKR7.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00005",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00005-dxJQY96qxlI1RrOY3GKJJeRbqiYyv9.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00006",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00006-upgW3b9KmvRAov3Ulrm9zvsSSRHvuf.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00007",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00007-OiyYwaXY6sShNDCIjAW00VARZeD1Zu.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00008",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00008-jMZOsCga3gDxE7FHh8qVmLAwNjRylx.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00009",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00009-2wt7yuc4xGYwSuWtRMcWmTdnDXGr17.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00010",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00010-AH8sNSapu4g3YF7bPJPoG8DnFVqets.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00011",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00011-u0j91sR3zi00Nhi5RN9ROo2CkHQz7v.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00012",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00012-LDl9jiSTQ69CVlsVLfMbkVgVevWl3J.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00013",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00013-GAwB8ISCyiWgeG9QG64wPJnDu8osai.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00014",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00014-71mse0kvS2qaKFycqj6inxGY9Qf836.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00015",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00015-eh7ItRN9OFiE87oIE3omSw7RpC7JTV.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00016",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00016-nlElz6j38CTk0s8MyM1nPRP31V3b6Y.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00017",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00017-AjiCNv7H29cBcIgt9mr2PGSuPZdLqO.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00018",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00018-SyRSIVRPtHOBBT5Ua8OPktr2VFOakF.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00019",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00019-nMgsAXFJLUr4mtM7yJhj0MI63zoZwv.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00020",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00020-jTmKWuUTydL8KmfTgtuhRenNKJEk5o.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00021",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00021-jCun84B1f6JBPkTLZehMdeE8Xw8kns.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00022",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00022-WAHGK9gEGpz7IbczJrIGZg7ICfSkIQ.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00023",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00023-WbFfYGMSalIIghQ7MfoHzjKtCvXPc6.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00024",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00024-Lxc3rpwwp9d81MZiy4rYGtB3lrM1X7.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00025",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00025-m9uXlUOa1iFFAhrjcMyAaSXnMcq3Fn.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00026",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00026-XErymS2uTwOECCLCyOS04xQwJS0mNe.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00027",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00027-ZVqXhEkEqs4jkjjYAHE1wh4nWeXiCM.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00028",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00028-zaSyRdTs58ASO89rmE49qoD7KqMXBf.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00029",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00029-pqSuK7tI7KVB7RntpdM1uJmlDJ3Opx.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00030",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00030-vNCeXUFSo0lo5126IHjdFK2jNS4i34.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00031",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00031-QTZOmJ6Aore8MRdh4Ywz1QJkqy5c4o.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00032",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00032-EFITKQf2iI1rjHejzZcEaL11OojnLb.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00033",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00033-51fUPUCtbzoKSFZzuThY9olYafQkxd.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00034",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00034-ygQPvnIxgScXGbxle58tdv9Xf4bhKR.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00035",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00035-VW1KGQ7meIirZH9BXzdtQ8JUkWeEVz.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00036",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00036-uNiB0rgAmldDZVaUxV28ZvYH3DU6y8.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00037",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00037-PQsTBQ5rgTEhlUoFXJfLSnHLiHyH7p.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00038",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00038-rUbHt5lORPij267EUqaCyjTjRXFOw2.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00039",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00039-OxyaVPtWZtJ7fFx2PUzqDpDiOf8DIY.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00040",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00040-qGwX445orNka3ye5TH2lUM4ajPKE9B.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00041",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00041-NjRSi6Fd44pRkSARlInhuF38Jls9R1.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00042",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00042-CgPWgvJlRRzAqKNrqMjEz2ta2I2ucz.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00043",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00043-lf50X5kbIBMnBEyhQiFl3SXURuTo5V.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00044",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00044-zxRBOklLIJthFihPuAKa9VSCLdlulE.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00045",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00045-xouQNQzQrdxssHBn0PdnSWYvSlpYmL.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00046",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00046-Lgxive0NnVpftthybv5xCfiLzgZGeU.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00047",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00047-G4i14fxGgrVlg0dZv534OU57yeaOw9.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00048",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00048-1BKfZ20Pt15usbbSTMyRKhjdwCemDC.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00049",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00049-G7E31r2KcI3YJ1RPnUryJ1FkB2HxxV.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00050",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00050-UgmnGaQYTXnNk31Bw4lM5ZbVeuWF91.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00051",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00051-RIcTcrZymFbfsm7XbX5rnMZSanpoEO.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00052",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00052-yhupemWVNfCTApWkrB0psJ1HDHN6Vh.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00053",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00053-0QI57V6TmFzZphroHDi4GLyTvzLreK.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00054",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00054-Ko2kM5F8JcnFDTknO4EZnvMnAOraEr.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00055",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00055-li2TllilqVnPnM9pvFYpK55MCzLiyI.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00056",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00056-w5nAfS4tOqqRuqZKuaV4SHinp10Hjs.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00057",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00057-XPLexc8nOA9HGqHxSx1KaRJtsOfbnO.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00058",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00058-qKOfXscnATNJChY92L6m8lC4HDuHTq.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00059",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00059-fcGsoz7PUx8VDhydOFj1J0yMe8MdzR.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00060",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00060-mIak2lK1RG49nySPPsSY5UnXEkgkaV.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00061",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00061-RUqTLyrKthnhvBpNswGGRr0rTkcPWg.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00062",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00062-XzJi9CaN7agQvzLGxhqMrv2cGD8LHj.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00063",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00063-eIOkEDIk1V2NMHfY56QjRSl0NptQLz.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00064",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00064-pRAfuZv4ivZaNrPJs1gfn3KyQGAJWa.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00065",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00065-KP95Ao4grYfJ9maoAdM28O1dllA2qt.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00066",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00066-qK2Ot6IrvGWiMToNiWNPVxzBmBq0h3.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00067",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00067-RI1KFMVmI4tDtG9JIgEVPs87qTjyFr.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00068",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00068-zBWxXLi50KaVP6MV3TjQ1dufRbNWj5.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00069",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00069-eR2f58QLm18G4vVoyMNfgTH2UnygVQ.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00070",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00070-hLDHefD6CbVK2E81x7cARITFCRu8Bw.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00071",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00071-rC8aNVxf2BlL4kw1LMXfF4fs2t3jJe.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00072",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00072-4K26qsEXsSEBPWfYYsp7Ar32XZ4pIH.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00073",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00073-P8FZHa6kMEMi8lGbBXT3ATkQ7PMMSC.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00074",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00074-mcynAW3v1v6wI4a6UQVSbnPo38B9Wf.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00075",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00075-fQgmDhQ2j3pyJn7EB3Cy1IY7NR78F0.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00076",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00076-PtmqvrGKuJKVQ5x0QkinDM7zFw8taA.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00077",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00077-pCAEtzUbgykdXvB543B8PCTHQhfMkj.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00078",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00078-h1ch2yfH87HzkqzKTCCXZ3swHRySlU.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00079",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00079-ndMhL5rMlBNB5w6iV4CaldwCKEVriR.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00080",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00080-hXzxrEPvI1MDzXSZlTlhzxMdWnMNRy.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00081",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00081-Hca3i2LuXifn3x1WT9wsgMD4623BqF.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00082",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00082-VshswuEMtnIehGZJyz0WY5AOJQCEFe.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00083",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00083-VHDchs1zk5DIamX1j2U5CuIaq1ZwUt.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00084",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00084-gQrmIW1IUZTU9QuBplPsHTzhsePm31.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00085",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00085-N8VTZNf7LIRuGvYf24VkficWtN8IQa.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00086",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00086-oXMhyEEBK8vjK31XA3O2irDNk0xPDQ.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00087",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00087-442SKhy5xYLKeX0HhBOoPS99fWvx8x.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00088",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00088-gqPA63FAscuuMrzOWYhFkBn6CC1brh.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00089",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00089-ay5UmsB6Eb1yDpYmAmiRWYlgpJCcBS.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00090",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00090-SY8s81GQTKunStUWc4Ja8jgFnBaS2r.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00091",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00091-qBAdCtzFTkcPCfCxu9dJoiCOHetGXU.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00092",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00092-jG4AqlhvNMjnNnc5gE1eKxQOzCzyWV.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00093",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00093-8rWh4mGXIu4hP1PSPUOF6f0uyoxkV9.png"
+      },
+      {
+        "type": "image",
+        "key": "firstexplosion_00094",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/Explosions/explosion1/firstexplosion_00094-ZgmdY0MnUQrz7mmEF2a4z8HDhsNZyU.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00016",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00016-te03uIXBhIaqblm7ItZ0uUpGO37bUe.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00017",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00017-y33DrONfKZeEp6LHFublDf4wBlfhpF.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00018",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00018-bqFyWGTdMN8xh0LsdDCfDnUfJDkSHk.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00020",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00020-FjCxs7yzvDFvRIBjCoJiziY9cF0TQV.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00021",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00021-RVJN8LyAVcWnRvk723eFvt1Jm00IGK.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00022",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00022-uuy9VzP8fqe2g0mU9EuKHRLD4hoBB6.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00023",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00023-1jFaXrryhISgFxUrsXKxp4CSz1fHPK.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00024",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00024-WOVoHS6gfXRdFwDa6NM3vlrjxzIEon.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00025",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00025-sXhEQe5FXxgfV6vt9kER8zEaKrCrF7.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00028",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00028-qgordl5BDX7cNfl32L3BIrXAcQEUZz.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00029",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00029-rT1SeLbdEvwUN9GdfKQArznOJDTTHV.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00030",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00030-jnlVHKEssuyBuDg9FN0bJB6dyLb5UC.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00034",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00034-ysMgvhhAwG5JhDeJPeDzmEwWsVzF2e.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00035",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00035-sxI2U0vdBImpVfImcA9ZIrAbYPnrCR.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00036",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00036-TYnd7YGpiDOs1Lncv2mAuN6vXqLt38.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00037",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00037-MHtbiLHbpDu5N8DA7F6lKx2LcGjvlT.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00038",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00038-DXCmJGu7R0ZVQ1wnA0QL7alAdLGjnZ.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00039",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00039-BliF1nkF9bHOIxww2qrSgMPQVotF3o.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00040",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00040-ZOiS032tUUAefWiWzXVEEa0DIXat0i.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00041",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00041-a5xtMkUmjgrFOonT7CyEvAHWkmcgWQ.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00042",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00042-7jomWh5dbnOypTyt0ttjpfawkJrdPH.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00043",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00043-GfXHush4Dv8NjKv1VmSJweIZywi9Sf.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00044",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00044-5jeQG1NimBc729duXaNUbufXxBvre0.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00045",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00045-Mz4ULTGD4wFfCoX1uwqQKXqlwgNuPG.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00046",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00046-CBheQ7wVmgDZCc4AZjNo6oYpblGJRl.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00047",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00047-VxJv6I4Blt5sy2OUlymDH3YsaUnzmJ.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00048",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00048-OWvCZZHjr5tQaKI77dZQVIiUBJf4Q7.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00049",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00049-FfXZemUnIdQCbt0MMW9nNDPbKOGHtR.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00050",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00050-iVB9BMf4OH1jErqV7KB9ox8WVhZ0sT.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00051",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00051-pQTjvjPPnEUWc9AV1xG0m86OrG4u2t.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00052",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00052-ipmO266Z9DlpE01sovj0HxQmDv9HR6.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00053",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00053-xLveZ0qHAks8eEHG8AwDlEAfPdQ8Qy.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00054",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00054-XNP0jkazpFMZXMBnPhibDX0xWkcaNo.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00055",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00055-VepVsmvYO3k8vEb7nC0mjUT5pyaQSy.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00056",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00056-CSBW22lODoSgi0iVkba18GGBLEZ831.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00057",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00057-Zpwf0gZdr488XUeQcRi10zWSApM40y.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00058",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00058-Hb745ewqbYnqHB0JeDUTFpVSYWUZrE.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00059",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00059-isOC08RQEGAk53f0zv80M3a8Pa0pVT.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00060",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00060-4CV0lvTZYlFlVXM5Uks15Ge1q7YDEL.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00061",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00061-Szgq2KIirnUVYSMerMCNLWDErRh25O.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00062",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00062-tITcF7uRPpNgrzaOsgiSjywJVmWXpo.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00063",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00063-eqGPraExaUvy8ig4goTwzLCZMgwo6b.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00064",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00064-S2J0ISZ1jArr34a0TXYNo7FqNfBgWM.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00065",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00065-RWBQGvU36jJwvz7ikIj8jic1bO6o8d.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00066",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00066-Zsyl0QgIB2lgSQ14TOowpo2C8n0SBr.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00067",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00067-7Ot1o4FngP9lsC6RpUH7V1GCQBsTIu.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00068",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00068-w3eJHHrnW7b779eJ6UH5gpF32X51rY.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00069",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00069-G4jTCDmVc4YUAx4YFC5B0VufDqNSuO.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00070",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00070-zXggsIZ9rhthEwB9SD02ukG1q2urTf.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00071",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00071-KyCDP4G6C6cF3k8FgVPuHxltTumUta.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00072",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00072-bzNt28R0TqyFLs5Lz1RnaA8mxNbCqB.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00073",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00073-ND0LERwxXbMC2j9g6UuRaHAU2HPQaC.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00074",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00074-DrYBMGZyaFuUUHQ8TQcxzGw39IodiJ.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00075",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00075-SI4HmkhjZPYzXmymaMvrbAmoPLA8p8.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00076",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00076-ZooQKgXpV8cG66RfvVBAOvxYcQLvuw.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00077",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00077-omnB6WFnjG0u6IRttYMjbrP7grmbt9.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00078",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00078-UgaNvBRbW8SxCdvqbsBVrMLuFDQQvL.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00079",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00079-PU0goLxK86PUccfkkbpRjAQ8TytTkd.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00080",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00080-pqzm0SrBlZ5Obo4kcjeWtSv4ljbhNe.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00081",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00081-WlWz1ro1IddOJ6J3X7rC6Sim2DnnG6.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00082",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00082-jAKZu4Oo8k9gAwJhMdNvDM2a23v7Bz.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00083",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00083-DRdJbMOiRSkDAh8FxIMzVNI9LjOsez.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00084",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00084-HsJdjcHlAqlIhdlR3oPaeWZPjJHcne.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00085",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00085-SYI03WnsKXIYlChckK9FjNMpUF3P75.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00086",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00086-gvQxYP90hXltAmrSItsdmRg86rTRf1.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00087",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00087-j1KJ8WTmzzsNJBm8MLFXJhVfx6X2f5.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00088",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00088-20pEva4dBmfi3DcQgSlAng7tvPmeE3.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00089",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00089-mD2XrOZHolnfB3obU4IZac56HUxp4N.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00090",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00090-e7iCPWAh04to9ABmOeUvLZYyRtJGJe.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00091",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00091-2SLWSJFvLbKLk6LwBKstLtpzpnjzSL.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00092",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00092-sEOj3ApY4oUjz7wg879yHLTV6iyzEs.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00093",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00093-sH5op7xABSAJ7D1XEhMI5DEikK9c14.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00094",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00094-SxLHkhiuzu6R2j3twUWuKudeyuJrnH.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00095",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00095-ysoPuvySb4wzsbN8KgKqwnIYpLWsij.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00096",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00096-xyQnY0N057vrLGkE5LcMX91qyGMHQG.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00097",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00097-MfMj6EC804mSyV63pfCa4ef7FJoBTm.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00098",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00098-emIImmvkwAZs25S1GY83ZDoBWrU7cX.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00099",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00099-4vfPWHn6YeCRr2AUtt7PowwInMfLs3.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00100",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00100-9X4bdQxtSZbcVw15oXcJ3bOhQFQ4lI.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00101",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00101-10gDDipRLUE5ySCoN5Mn5gzQ3ZLO6x.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00102",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00102-3kfUCoUEzXM5dquD4DAZRRV7UJgfh1.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00103",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00103-nrAwRt4y2V8u8m8MYVOnQPIBjKP9w7.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00104",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00104-djNiHOLaxBMjbVDXLhRvToxo04QL2Q.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00105",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00105-X9iKj0aaBjv6pTAZ0zxInK2s3AFxfj.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00106",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00106-jw8MGTlyjkHK7fdjoY7BbSpsRMpSx4.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00107",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00107-2xbc7X4Bx5eSNflm22mJl05I7PTESY.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00108",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00108-3pAsEJnLsoPMI49peNQ9eY7R0yOh50.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00109",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00109-KXTK8KYw8JhnP0gtAIXa2xktnXvTnE.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00110",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00110-JySh5EQA6x0gPLWIgXEixNFHxpzvxU.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00111",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00111-89wBYtyKi2gFYBLt6sonvs9ff8ZbO7.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00112",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00112-ll0vqVbRuztoIl0ZAOuKcapUIlCw6q.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00113",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00113-YwzJ3I93Kx93Q6RKzcyQPWmo8dlKTg.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00114",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00114-pLOy30cz6eYRwFQRNQbScY4vCHVab3.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00115",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00115-NfreJJdyWDljyLe1TWVbBcfJatnknu.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00116",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00116-NZb5leYLdG44prWpKs3LaJFTNrcLsI.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00117",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00117-FaVpNkhNXQ7juptF2vm0JJARLlyMo5.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00118",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00118-ySN8XhOEKfhIRIJUaByZSV8jhYziMH.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00119",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00119-ab6u5EQ0s35VMJHPMCtFf44OeGzQrQ.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00120",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00120-H3ysRghiBQZZ0nfs9NzU8cojFyU5hX.png"
+      },
+      {
+        "type": "image",
+        "key": "groundfire_00121",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/GroundFlames/flames1/groundfire_00121-UOQIBDzM3SThfyM5n0W7jgNyVfwUpK.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0001",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0001-swMeGIfFLUdDBe5Zylu7QeUcL0FmsC.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0002",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0002-c9q0fPTRrgVYhZ3RFzGP8FIFKg6Dcf.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0003",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0003-PZI7wcsZffLdMl5HRAPVJlle7eQQgs.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0004",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0004-LiTbBNcpWk8ifQ95n3kjohIpxjqMxP.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0005",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0005-zqx7374EZplSqIQ7nWrz9SuUVPbFVc.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0006",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0006-zXRc2KPsw4BKgmvARhazaZ0l1WA7gI.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0007",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0007-NqHMPzFBec5vFhwpcxRtdTObXlffOW.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0008",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0008-xnTWwHTLFOaLU6gUJ0N7XgVvnIbIn2.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0009",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0009-KVj2ScerVjVQDdMRmjNunAaLdB4Wip.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0010",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0010-J5ynpkJpmiDGHhx60jXsUfcxRrpRev.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0011",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0011-sh0xVAl16r8t2VaAMJHwMDo0K72j7C.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0012",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0012-MLscloZDsrP9psOxKpRJwwAkGweUnZ.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0013",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0013-PBfcmzp0JAlzea7G7WAoPtrfyvDpyW.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0014",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0014-kjRu4lENpdHnuVvsKjOyA2y36Eogpu.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0015",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0015-k8ergEofpaQUtf7bsLoL6zIeA1f8vH.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0016",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0016-4MgfXI2DkSj4iDNDx1asjv9WyVCuZz.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0017",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0017-PUFwfn7cSBsJc5xUZTScaPgf7mhWbD.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0018",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0018-PJaZt4a9WQHsGI9JqyJJpuLd510U9g.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0019",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0019-BCTesYxwOX9m6M25XaglglvWLoq6Dv.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0020",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0020-SMqaHMKwUtdB9vEU49ETmyGdRJHMEz.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0021",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0021-gTfCsO7w5ISec76PNsu7UUupcpLY4G.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0022",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0022-wo2Pb779anqGAAgGtzJUZq4Q43ixcV.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0023",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0023-4S6oXW7VKWowtubcHJME5UIH4lQ3ZN.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0024",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0024-a7S1tzPlEQqQegs7MhC4ZQEMYDpDI5.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0025",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0025-p2vxImQcZ7FfJizAzZyV2bxbkP7qRM.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0026",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0026-ASglzPc2gT6mtzupQZ14cDEPmAUau2.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0027",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0027-gcqbkaVxxCvNQIM9Uhsc7OvTUYfkAs.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0028",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0028-l0fAfSFQ0OrcKW5tc0G9eZslAwacKz.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0029",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0029-nO4Cq0qQxuE6OXSX094RvCj6hvdbE3.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0030",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0030-2pf6mlShhWaA0WCI9nW9N36JipMD19.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0031",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0031-KwIikw2Lji8iv2xrjtxOBp4cSrPkkp.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0032",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0032-a9EFrFubZv0bq4CnjVJMei1o3FIaiN.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0033",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0033-hg1QqoJQyhXzWr8i9ruoCP41v8lcWo.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0034",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0034-kCXmQz5QXOpJuyUz9vXAoKpvig2dk2.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0035",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0035-UXUyWe6lGPAyWCQda3xrZSxgED6nRa.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0036",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0036-HyrTaEiHoUop0Ee6121NweEQQNPXBf.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0037",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0037-vlgIlZRZmXxoQ7iaEQIYgfWUMLQ4Z2.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0038",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0038-6dRifbyqPisvcY80YaMB96Ziv314n2.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0039",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0039-hjt3TiAZq0Vz7eCc995xniUwKfNUuq.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0040",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0040-p1Hd8vCO92Eh7JBMkP3CyeMrl2lXQi.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0041",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0041-DMwN2B6sOGXOcWdwBDxOhyuRWvl3Hx.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0042",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0042-8rwnxRfo93ZDGjg35krzKutBURPgDK.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0043",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0043-BObqWqJfgISmmH54lStmHaeNent4Ut.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0044",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0044-1U5ez82QwKFu4DMmEI77ucU9hw1Yxj.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0045",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0045-t3tAuwwRQ7oI1enazb8x0cwgw3X9c3.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0046",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0046-SL4hp7jmfc6Qf3ZsZNbgaL4dtJUga1.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0047",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0047-coQeDDCU4a6eKDd7ixpHMY5WagbzW3.png"
+      },
+      {
+        "type": "image",
+        "key": "SpinningMoney0048",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/effects/coin/SpinningMoney0048-UDy3nye21TtWJJyQx697Xnp0XMqVr6.png"
+      }
+    ]
+  }
+}

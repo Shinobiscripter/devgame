@@ -1,0 +1,591 @@
+{
+  "buttons": {
+    "files": [
+      {
+        "type": "image",
+        "key": "drop-button-active",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/icons/drop-active-Zb6rzhKYWWmbSf3lDYiKPE6YmRR9Js.png"
+      },
+      {
+        "type": "image",
+        "key": "drop-button",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/icons/drop-dbHODLhEqg725nBUEodr6ElqLsW6Hf.png"
+      },
+      {
+        "type": "image",
+        "key": "backarrow",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/icons/BackARROW-hTJa3WXwxb81L3TEcD7dSLGTgs5Sfq.png"
+      },
+      {
+        "type": "image",
+        "key": "backarrow1",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/backarrow1-9qRyBhB8sBCOlRuanhPOHf923n1dsu.png"
+      },
+      {
+        "type": "image",
+        "key": "backarrow2",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/backarrow2-9YAMJFG9Qk3JPakLIvG2F1ZjLa3AB6.png"
+      },
+      {
+        "type": "image",
+        "key": "backarrow3",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/backarrow3-Zs4Og9FYvwhaRGo24N4SIoylKzNbUp.png"
+      },
+      {
+        "type": "image",
+        "key": "basket-box",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/boxes/BaskedBoxUNLOCKED-O3zCDtDTqlT4wFsWlO0CW6xwab6LgP.png"
+      },
+      {
+        "type": "image",
+        "key": "basket-box-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/boxes/BaskedBoxLOCKED-f91G26sGL32vOLosckIaytT98wJowH.png"
+      },
+      {
+        "type": "image",
+        "key": "battleaxe-item",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/shop/FAKEbattleaxe-51ZPWNP8Xg4ELgL4bmtXZi6wYQ6ida.png"
+      },
+      {
+        "type": "image",
+        "key": "blood-box",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/boxes/BloodBoxUNLOCKED-0JU80o3pz6cupaxWEjRHK8qRTjpwoB.png"
+      },
+      {
+        "type": "image",
+        "key": "blood-box-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/boxes/BloodBoxLOCKED-2xgPhB6aGIBTFPQoR2clAFEGNXdyUY.png"
+      },
+      {
+        "type": "image",
+        "key": "boxes",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/icons/BuddyBoxesJournal%20icon-f7LGgiU3LTeRAGEdKM1i6QqeI5V7dj.png"
+      },
+      {
+        "type": "image",
+        "key": "boxes-page",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/boxes/boxes-page-KN1veebSRRVm0uIuKhCb0m37UmgbFN.png"
+      },
+      {
+        "type": "image",
+        "key": "boxes-selected",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/icons/BoxesSELECTED-QaBRLywO0MtoLnTfmp7t0Tsh5Gt3qI.png"
+      },
+      {
+        "type": "image",
+        "key": "buddy-skin-purchased",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/skins/BuddyBag2%20Unlocked-2N44mQozfqM8vUucgb8B0UEcioau96.png"
+      },
+      {
+        "type": "image",
+        "key": "buddy-skin-unlocked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/skins/Buddy%20Guy%20Locked%20(1)-vCrA4cN9mKYIWTlCAI6vcQjJSB8VF5.png"
+      },
+      {
+        "type": "image",
+        "key": "chainsaw-button",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/TeethUNLOCKED-8IDfZRSIXMOSux2rf2PaESKQaFojin.png"
+      },
+      {
+        "type": "image",
+        "key": "chainsaw-button-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/TeethLOCKED-AxVZPlQ38hHXdW1aB2PppyaAcwbED7.png"
+      },
+      {
+        "type": "image",
+        "key": "close",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/icons/CLOSEicon-g4WLPKWkMI8UY5lPLOy6E6Fath1ZFI.png"
+      },
+      {
+        "type": "image",
+        "key": "coming-soon-box",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/boxes/coming-soon-box-GZ0BCchHagTfpjb9GECdFmpDp0FISD.png"
+      },
+      {
+        "type": "image",
+        "key": "coming-soon-skin-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/skins/Final%20Page-FSEU3RsbkoQ0agVFg4Qw4ZW92zILLS.png"
+      },
+      {
+        "type": "image",
+        "key": "deagle-button",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/Deagle-96Uy0kthgIdxgi98hVtnbB5GIGPsmu.png"
+      },
+      {
+        "type": "image",
+        "key": "dynamite-item",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/shop/DynamiteUNLOCKED-IqbkDD4b1fECO2UTsBvDPTNRgxY34y.png"
+      },
+      {
+        "type": "image",
+        "key": "dynamite-item-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/shop/DynamiteLOCKED-VNjYM7gAYSz5sTyal7kc4Fc5Haq58m.png"
+      },
+      {
+        "type": "image",
+        "key": "fire-bomb-button",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/HeatUNLOCKED-KAtnlbavMExdbxlsXHsz6pG8rCWlVC.png"
+      },
+      {
+        "type": "image",
+        "key": "fire-bomb-button-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/HeatLOCKED-dS0D4SeMEUAOFZMSnO4j1mpCEErOF0.png"
+      },
+      {
+        "type": "image",
+        "key": "flamethrower-item",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/shop/BuddyBurnerUNLOCKED-Od5d1jlhkXXhmiiD5czyWt0mc6a9RZ.png"
+      },
+      {
+        "type": "image",
+        "key": "flamethrower-item-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/shop/BuddyBurnerLOCKED-tmjlFqch90We7iy0c2NZRqaPl3OJU5.png"
+      },
+      {
+        "type": "image",
+        "key": "flamethrower-unreleased",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/shop/WILLBEREALflamethrower-Pj1Cw6MmmjNV9DGV3yxNrfnlMCakXz.png"
+      },
+      {
+        "type": "image",
+        "key": "gasnade-item",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/shop/FAKEgasnade-TqBPKSNc03oHC2BCpqwdVIYDHV2Za5.png"
+      },
+      {
+        "type": "image",
+        "key": "grenade-button",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/Nade-vR2Az72tSTWoTCx81QzHciE62bDLQa.png"
+      },
+      {
+        "type": "image",
+        "key": "healthbar",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/Healthbar-gULh6eFAsPAGGei5VagjjRJwBOyOdV.png"
+      },
+      {
+        "type": "image",
+        "key": "kar98-item",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/shop/Kar98kUNLOCKED-3Yla5urGfsFbNW0th0g2cgdyCpFE8m.png"
+      },
+      {
+        "type": "image",
+        "key": "kar98-item-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/shop/Kar98kLOCKED-37PpsePk0t6om4cAVbcuoQlBLRyJLg.png"
+      },
+      {
+        "type": "image",
+        "key": "katana-item",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/shop/KatanaUNLOCKED-uTkQCXiwEWm9MARVRnRUHNvlGUQyI9.png"
+      },
+      {
+        "type": "image",
+        "key": "katana-item-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/shop/KatanaLOCKED-8m4VAV37CKj1DD67kzLyE4K4jF9dem.png"
+      },
+      {
+        "type": "image",
+        "key": "knife-button",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/Nife-XJCDOmtE5Jo9CzvqhYGcHLBv0pbeek.png"
+      },
+      {
+        "type": "image",
+        "key": "levels",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/icons/BuddyLevelsJournal%20icon-P9bu3qd8ar7oGMKVW8neXF1MStitkt.png"
+      },
+      {
+        "type": "image",
+        "key": "levels-page",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/levels/levels-page-VvouiJnZkPatgmR58eWgUKhshEFUqn.png"
+      },
+      {
+        "type": "image",
+        "key": "levels-selected",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/icons/LevelsSELECTED-EHhRCniySzK4FdsBSYz6klbUtg0CNm.png"
+      },
+      {
+        "type": "image",
+        "key": "lightsaber-button",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/LightSaberUNLOCKED-8lfdT77VauBpRO0Q8r8JF0XuV0FvGO.png"
+      },
+      {
+        "type": "image",
+        "key": "lightsaber-button-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/LightSaberLOCKED-oao9ScyqCt2FBskPowPl6XNLGjlgjb.png"
+      },
+      {
+        "type": "image",
+        "key": "logo-select",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/icons/LogosSelect-cyN63TE2iTLARKMRQkHRxbYwGD5q1n.png"
+      },
+      {
+        "type": "image",
+        "key": "main-box",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/boxes/CardboardBoxIcon-DyRVDt04cpSuusGYuMCZCqV0wxVUOy.png"
+      },
+      {
+        "type": "image",
+        "key": "mg-button",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/BG42UNLOCKED-tUgpETeqwU0qpxUlar5GWwmtvkMaS9.png"
+      },
+      {
+        "type": "image",
+        "key": "mg-button-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/BG42LOCKED-Eu3FkdF5hvqrCbXQX8bP1S9dPpfOUD.png"
+      },
+      {
+        "type": "image",
+        "key": "mil-clean",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/miliclean-VDY6mDZWEGBBynAKH8GMDQiP0lZW4f.png"
+      },
+      {
+        "type": "image",
+        "key": "mil-dead",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/milidead-nsgGEKgJueJGjEjGZsFvENlMTZYPyo.png"
+      },
+      {
+        "type": "image",
+        "key": "mil-heavy",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/miliheavy-h4o5ISxBKrepUWQ8ngoJkZIlOfTlcq.png"
+      },
+      {
+        "type": "image",
+        "key": "mil-light",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/mililight-OyjGYcHN386IHBGTe6M3KHpPCZIhzZ.png"
+      },
+      {
+        "type": "image",
+        "key": "mil-skin-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/skins/Stage1T-Kr183RqUQqe1walNxZmpbgqFAuNC4X.png"
+      },
+      {
+        "type": "image",
+        "key": "mil-skin-purchased",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/skins/Stage3T-QPavFfl79C5IwgHAceBAredqgjrwoG.png"
+      },
+      {
+        "type": "image",
+        "key": "mil-skin-unlocked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/skins/Stage2T-eiMo5BEY4fae0huBigThqnHtJr7BFO.png"
+      },
+      {
+        "type": "image",
+        "key": "musk-clean",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/muskclean-JMYQMVDRDZLkZ00o7QO67w7mvL4HcN.png"
+      },
+      {
+        "type": "image",
+        "key": "musk-dead",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/muskdead-2EE0wP99abbJhFx0CEyHz1bBn4KPpI.png"
+      },
+      {
+        "type": "image",
+        "key": "musk-heavy",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/muskheavy-u4zSNfA4dtyE6c38Axelo6eTrTh94E.png"
+      },
+      {
+        "type": "image",
+        "key": "musk-light",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/musklight-y6TITl13zbC9xxE8R1XrqI12tG73PW.png"
+      },
+      {
+        "type": "image",
+        "key": "musk-skin-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/skins/Stage1G-LyxQEQ02n7yxnWPeTNQcJdl03yYxvL.png"
+      },
+      {
+        "type": "image",
+        "key": "musk-skin-purchased",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/skins/Stage3G-dmkCc6axYTZjc31r9Cr6XTAnMTDcre.png"
+      },
+      {
+        "type": "image",
+        "key": "musk-skin-unlocked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/skins/Stage2G-eP5zNL4Tn8AGiMhF0Uv0nihn058XvS.png"
+      },
+      {
+        "type": "image",
+        "key": "mute",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/icons/muteicon-xJgsGBsFx2UpmqQWjInEwTuqApLGv4.png"
+      },
+      {
+        "type": "image",
+        "key": "Page",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/Page-rBzlbKzfBsUt7Z9GoXgS5uPUewUdiL.png"
+      },
+      {
+        "type": "image",
+        "key": "buddy-clean",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/papclean-m0wtSplqJYsKSPSJmM8h60pJ2cAPDa.png"
+      },
+      {
+        "type": "image",
+        "key": "buddy-dead",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/papdead-dwG2Z57GFsQXzOjDrVpE03pWtlnjOe.png"
+      },
+      {
+        "type": "image",
+        "key": "paper-clean",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/bagclean-WoIYdW0w5u4L61nx5EtbzFmtfA7IML.png"
+      },
+      {
+        "type": "image",
+        "key": "paper-dead",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/bagdead-wwFqbsUKYdFtuUAJUGEa8P2cKNqnhO.png"
+      },
+      {
+        "type": "image",
+        "key": "paper-heavy",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/bagheavy-s4PHqaXbYkzOtAWfIhr9g8oWf7gaKT.png"
+      },
+      {
+        "type": "image",
+        "key": "paper-light",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/baglight-DiHs03kGm22AGRHsB9gHjP0FSRBjsQ.png"
+      },
+      {
+        "type": "image",
+        "key": "paper-skin-purchased",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/skins/FreeBud-gRLrD1iahbCJGnuHPnHEAax6P0GP85.png"
+      },
+      {
+        "type": "image",
+        "key": "buddy-heavy",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/papheavy-llellglhARIiKkHlSRARnAr2y4kup4.png"
+      },
+      {
+        "type": "image",
+        "key": "buddy-light",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/paplight-FRplbmhSDCdhkEdLJGFeaVlhMzlmlg.png"
+      },
+      {
+        "type": "image",
+        "key": "present-box",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/boxes/PresentBoxUNLOCKED-ck81hcz7jhnFZI46nb4rNQ3TvAd98g.png"
+      },
+      {
+        "type": "image",
+        "key": "present-box-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/boxes/PresentBoxLOCKED-cDx8a6ROkSSVQeQdjun3Rqo5g4DxNj.png"
+      },
+      {
+        "type": "image",
+        "key": "railgun-button",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/RailGunUNLOCKED-92iZpKVs5V5rnzfaCbnHtGRLPq3hWt.png"
+      },
+      {
+        "type": "image",
+        "key": "railgun-button-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/RailGunLOCKED-QJ8jule4zf0OXr2xMvt1BBcfZicaKx.png"
+      },
+      {
+        "type": "image",
+        "key": "raygun-button",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/RayGunUNLOCKED-S4EscRTWqGlN7axbCCL2fPPsFecuZA.png"
+      },
+      {
+        "type": "image",
+        "key": "raygun-button-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/RayGunLOCKED-FiX9jzq9zuXN6ZL7DAMVDYd1B4G12m.png"
+      },
+      {
+        "type": "image",
+        "key": "rpg-button",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/BuddyBlasterUNLOCKED-wxQgBCRiPbzLukk7IbglW6bpdgYAh8.png"
+      },
+      {
+        "type": "image",
+        "key": "rpg-button-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/BuddyBlasterLOCKED-s0kYJL5LewxZHDoOg1lnzq4aulZR2i.png"
+      },
+      {
+        "type": "image",
+        "key": "santa-skin-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/skins/SantaSkin%20Buddy%20Clause%20Locked-efqlGyN87DhIppAeJQCsBcu9ohA1vR.png"
+      },
+      {
+        "type": "image",
+        "key": "santa-skin-purchased",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/skins/Santa%20Skin%20Buddy%20Clause%20Unlocked-TXfk7HsOecsURykNNK9zZKbC3rupJt.png"
+      },
+      {
+        "type": "image",
+        "key": "santa-skin-unlocked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/skins/SantaSkin%20Buddy%20Clause%20Locked%20(1)-nxt4okykDPlqQTwAJEVNgUKE8Ra3Zu.png"
+      },
+      {
+        "type": "image",
+        "key": "santa-clean",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/santaclean-LWzpx1AY6r0DlDurIfMODcec5NiutH.png"
+      },
+      {
+        "type": "image",
+        "key": "santa-dead",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/santadead-dMKenRnaZGajSCIKcZp5v9gCTGUl6p.png"
+      },
+      {
+        "type": "image",
+        "key": "santa-heavy",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/santaheavy-zWsJ1SkczEaKKuKrJ7m0yzJEEixdHn.png"
+      },
+      {
+        "type": "image",
+        "key": "santa-light",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/santalight-fkhyxgBUlIUFhNcHwQ9pY2UNbbnDyC.png"
+      },
+      {
+        "type": "image",
+        "key": "shoe-box",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/boxes/ShoeBoxIconUNLOCKED-yXhW1rNf5cgxagLI7cXtDdzvB69bFR.png"
+      },
+      {
+        "type": "image",
+        "key": "shoe-box-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/boxes/ShoeBoxIconLOCKED-JiNQfQEXscnWMSLjVuOYeWzkVnLsJ6.png"
+      },
+      {
+        "type": "image",
+        "key": "shop",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/icons/BuddyShopJournal%20icon-cSCu8NpJmIeGwO2AjAP3lbd6lURZRL.png"
+      },
+      {
+        "type": "image",
+        "key": "shop-page",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/shop/ShopPageRaw-Lj69CMjx74MNBEFIw3cTV1619mqJqC.png"
+      },
+      {
+        "type": "image",
+        "key": "shop-selected",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/icons/ShopSELECTED-agMEgiq0nuZrUwK0WcQonPELZaA80g.png"
+      },
+      {
+        "type": "image",
+        "key": "skins",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/icons/BuddySkinsJournal%20icon-QQRxPW1guf5kbmf3WQfL8OA65YnUpq.png"
+      },
+      {
+        "type": "image",
+        "key": "skins-page",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/skins/SkinsJournalRaw-snqV6Ajuh77ns3PO9DecCXB6VHoumq.png"
+      },
+      {
+        "type": "image",
+        "key": "skins-selected",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/icons/SkinsSELECTED-TKTjVu7zLZRg5EeXFw7EJMOfv41iH8.png"
+      },
+      {
+        "type": "image",
+        "key": "sol-clean",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/solclean-mLMk8C3Nj49p79Kl2ytOvoqQ9UpA1J.png"
+      },
+      {
+        "type": "image",
+        "key": "sol-dead",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/soldead-U0IiC5Yq6PPLWv93pPVnz9yz6EsBXH.png"
+      },
+      {
+        "type": "image",
+        "key": "sol-heavy",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/solheavy-ZhAxMRl1juU7SnThKu2OCjUfixF2xS.png"
+      },
+      {
+        "type": "image",
+        "key": "sol-light",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/healthbar/sollight-jJ43KDPYrxhl7la4dr1Ma05bIuB4ZA.png"
+      },
+      {
+        "type": "image",
+        "key": "sol-skin-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/skins/Stage1S-8zM5Eci7prkM5Yc2eksQPhoqAvYfDk.png"
+      },
+      {
+        "type": "image",
+        "key": "sol-skin-purchased",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/skins/Stage3S-bpzHIsbgVftrBh885hoV8VMEBWMPc5.png"
+      },
+      {
+        "type": "image",
+        "key": "sol-skin-unlocked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/skins/Stage2S-GEnh67FFnz5GdK47dsc4wrLRkaZnXv.png"
+      },
+      {
+        "type": "image",
+        "key": "sticky-bomb-button",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/AntiBGUNLOCKED-iUN0htKlKcerE7ZPlLM9qlxNNqUQQb.png"
+      },
+      {
+        "type": "image",
+        "key": "sticky-bomb-button-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/AntiBGLOCKED-o9bk7nnRNLPHY0BHxJshTTjtVKSESp.png"
+      },
+      {
+        "type": "image",
+        "key": "tier1-bg",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/FreePageBG-JLKQRVzRp4PvoL21ggRngH8PJ9uaGH.png"
+      },
+      {
+        "type": "image",
+        "key": "tier1-button",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/levels/FREETier-dZHjD1u8bWKVR4L9ImhURLlnpnzA66.png"
+      },
+      {
+        "type": "image",
+        "key": "tier2-bg",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/GangstapageBG-jpOlftRQLRi1TvTpuqqdej4kjKtALn.png"
+      },
+      {
+        "type": "image",
+        "key": "tier2-button",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/levels/Tier2-KduwX8T4fDZMEziwztwhTqWdNuVjbH.png"
+      },
+      {
+        "type": "image",
+        "key": "tier2-button-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/levels/Tier2LOCKED-H4NZgLTuAAbtSJOmMB1bg895bxIu0F.png"
+      },
+      {
+        "type": "image",
+        "key": "tier3-bg",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/TrenchWarriorBG-nt7Xbg2OFa2ZTLVGB6837VFg9X0dV8.png"
+      },
+      {
+        "type": "image",
+        "key": "tier3-button",
+        "url": "assets/buttons/levels/Tier3.png"
+      },
+      {
+        "type": "image",
+        "key": "tier3-button-locked",
+        "url": "assets/buttons/levels/Tier3LOCKED.png"
+      },
+      {
+        "type": "image",
+        "key": "tier4-bg",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/SolanaLegendBG-fLKhQLMAqHeTOe7yljd4aXpKX8RnrJ.png"
+      },
+      {
+        "type": "image",
+        "key": "tier4-button",
+        "url": "assets/buttons/levels/Tier4.png"
+      },
+      {
+        "type": "image",
+        "key": "tier4-button-locked",
+        "url": "assets/buttons/levels/Tier4LOCKED.png"
+      },
+      {
+        "type": "image",
+        "key": "tommy-button",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/TommyUNLOCKED-lJ431xLuI3pcF1raoAMMG1LRQb8Lt0.png"
+      },
+      {
+        "type": "image",
+        "key": "tommy-button-locked",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/pages/TommyLOCKED-8W5DTuqSMlQuogsnRgR91BUCBCsACw.png"
+      },
+      {
+        "type": "image",
+        "key": "unmuted",
+        "url": "https://4ev7uhebvckwgaxr.public.blob.vercel-storage.com/buttons/icons/Unmuted%20Icon-1D8Swg0JKP6TxNvhojOZDTvdtnGx9t.png"
+      }
+    ]
+  }
+}

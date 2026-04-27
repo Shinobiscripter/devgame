@@ -1,0 +1,74 @@
+{
+  "section1": {
+    "files": [
+      {
+        "url": "assets/buttons/boxes/BloodBoxUnreleased.png",
+        "type": "image",
+        "key": "blood-box-unreleased"
+      },
+      {
+        "url": "assets/loadingScreen/BG95.jpg",
+        "type": "image",
+        "key": "BG"
+      },
+      {
+        "url": ["assets/sounds/bgMusic.mp3"],
+        "type": "audio",
+        "key": "bgMusic"
+      },
+      {
+        "url": "assets/coin.png",
+        "type": "image",
+        "key": "coin"
+      },
+      {
+        "url": "assets/buttons/socials/DexLogo.png",
+        "type": "image",
+        "key": "dex-button"
+      },
+      {
+        "url": "assets/buttons/socials/DexLogoACTIVE.png",
+        "type": "image",
+        "key": "dex-button-active"
+      },
+      {
+        "url": "assets/buttons/socials/Xicon.png",
+        "type": "image",
+        "key": "twitter-button"
+      },
+      {
+        "url": "assets/buttons/socials/XLogoACTIVE.png",
+        "type": "image",
+        "key": "twitter-button-active"
+      },
+      {
+        "url": "assets/buttons/socials/TeleLogo.png",
+        "type": "image",
+        "key": "telegram-button"
+      },
+      {
+        "url": "assets/buttons/socials/TeleLogoACTIVE.png",
+        "type": "image",
+        "key": "telegram-button-active"
+      },
+      {
+        "url": "assets/buttons/icons/InfoIcon.png",
+        "type": "image",
+        "key": "info-button"
+      },
+      {
+        "url": "assets/buttons/icons/InfoActive.png",
+        "type": "image",
+        "key": "info-button-active"
+      }
+    ]
+  },
+  "meta": {
+    "app": "Phaser Editor 2D - Asset Pack Editor",
+    "contentType": "phasereditor2d.pack.core.AssetContentType",
+    "url": "https://phasereditor2d.com",
+    "version": 2,
+    "showAllFilesInBlocks": false
+  }
+}
+
